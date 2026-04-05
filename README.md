@@ -1,2 +1,24 @@
-# AI-Resume-Parser---AI-project-
-An AI-powered web application that analyzes resumes and ranks candidates based on their relevance to a given job description. Built using Streamlit, NLP, and semantic similarity models, this tool helps recruiters quickly identify the most suitable candidates.
+# AI Resume Parser
+
+This project uses AI to match resumes with job descriptions.
+
+## Features
+- Resume similarity scoring
+- Candidate ranking
+- Embedding-based matching
+
+## Tech Stack
+- Python
+- NLP
+- Sentence Transformers
+
+## How to Run
+
+1. Install dependencies:
+pip install -r requirements.txt
+
+2. Run:
+python app.py
+
+## Note
+Dataset and resumes are not uploaded due to size. You can add your own in /data and /Resume folders.
