@@ -22,3 +22,4 @@ python app.py
 
 ## Note
 Dataset and resumes are not uploaded due to size. You can add your own in /data and /Resume folders.
+Run precompute.py to generate embeddings before running app.py
